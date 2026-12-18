@@ -1,0 +1,174 @@
+<resources>
+    <string name="app_name">SoccerBot Console</string>
+    <string name="app_subtitle">ESP32 TELEMETRY &amp; TUNING TERMINAL</string>
+
+    <string name="tab_telemetry">TELEMETRY</string>
+    <string name="tab_tuning">TUNING</string>
+    <string name="tab_blackbox">BLACKBOX</string>
+    <string name="tab_settings">SETTINGS</string>
+
+    <string name="status_connected">CONNECTED</string>
+    <string name="status_degraded">LINK_DEGRADED</string>
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_reconnecting">RECONNECTING</string>
+    <string name="status_mock">DEMO MODE</string>
+
+    <string name="estop_button">E-STOP</string>
+    <string name="reset_estop_button">RESET E-STOP</string>
+    <string name="reset_estop_title">Confirm E-Stop Reset</string>
+    <string name="reset_estop_message">Clearing Emergency Stop re-arms motor and kicker actuation. Ensure the robot chassis is clear before proceeding.</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="cancel">CANCEL</string>
+    <string name="delete">DELETE</string>
+    <string name="create">CREATE</string>
+    <string name="save">SAVE</string>
+    <string name="close">CLOSE</string>
+
+    <string name="connect_header">SELECT TARGET ROBOT</string>
+    <string name="connect_filter_hint">FILTER PREFIX: SoccerBot-</string>
+    <string name="connect_scan">SCAN</string>
+    <string name="connect_stop_scan">STOP SCAN</string>
+    <string name="connect_scanning">Scanning BLE advertisers...</string>
+    <string name="connect_empty_title">NO ROBOTS FOUND</string>
+    <string name="connect_empty_body">Power on an ESP32 advertising as SoccerBot-XX or launch Demo Mode to inspect the console.</string>
+    <string name="connect_demo_launch">LAUNCH DEMO MODE</string>
+    <string name="connect_demo_subtitle">Simulated 20 Hz telemetry stream without physical hardware</string>
+    <string name="connect_permission_title">BLE PERMISSION REQUIRED</string>
+    <string name="connect_permission_body">Grant Bluetooth Scan and Connect permissions to discover SoccerBot devices.</string>
+    <string name="connect_permission_grant">GRANT PERMISSION</string>
+    <string name="connect_bt_off_title">BLUETOOTH DISABLED</string>
+    <string name="connect_bt_off_body">Enable Bluetooth on this device to scan for nearby robots.</string>
+    <string name="connect_bt_enable">ENABLE BLUETOOTH</string>
+    <string name="connect_action">CONNECT</string>
+    <string name="connect_rssi">RSSI</string>
+    <string name="connect_backoff_msg">Retry attempt %1$d in %2$d ms</string>
+    <string name="connect_mock_badge">SIM</string>
+    <string name="connect_protocol_info">CONTRACT v1 · MTU 247 (MIN 185)</string>
+
+    <string name="robot_id_format">BOT-%1$02d</string>
+    <string name="rtt_label">RTT</string>
+    <string name="loss_label">LOSS</string>
+    <string name="mtu_label">MTU</string>
+    <string name="state_label">STATE</string>
+    <string name="na_value">N/A</string>
+    <string name="na_no_adc">N/A (No ADC)</string>
+
+    <string name="chart_motor_title">MOTOR OUTPUT (L / R)</string>
+    <string name="chart_pwm_title">PWM DUTY (LPWM / RPWM)</string>
+    <string name="chart_loop_title">CONTROL LOOP TIME (µs)</string>
+    <string name="chart_ds4_title">DS4 PACKET AGE (ms)</string>
+    <string name="chart_window_hint">10s · 20 Hz</string>
+
+    <string name="card_ds4">DUALSHOCK 4</string>
+    <string name="card_motor_fault">MOTOR FAULT</string>
+    <string name="card_kicker">KICKER</string>
+    <string name="card_system">SYSTEM &amp; IMU</string>
+    <string name="ds4_conn_ok">LINKED</string>
+    <string name="ds4_conn_lost">LOST</string>
+    <string name="fault_none">OK (0x00)</string>
+    <string name="fault_left">L-FAULT</string>
+    <string name="fault_right">R-FAULT</string>
+    <string name="kicker_armed">ARMED</string>
+    <string name="kicker_disabled">DISABLED</string>
+    <string name="kicker_active">FIRING</string>
+    <string name="kicker_cooldown">COOLDOWN</string>
+    <string name="sys_heap">FREE HEAP</string>
+    <string name="sys_vbat">BATTERY</string>
+    <string name="sys_imu_yaw">IMU YAW</string>
+    <string name="sys_imu_rate">IMU RATE</string>
+    <string name="sys_imu_offline">IMU OFFLINE</string>
+    <string name="sys_loop_us">LOOP</string>
+
+    <string name="test_kicker_hold">HOLD 300ms TO TEST KICK</string>
+    <string name="test_kicker_firing">DISPATCHING KICK PULSE...</string>
+    <string name="test_kicker_locked">INTERLOCK LOCKED</string>
+    <string name="interlock_estop">Clear E-Stop first</string>
+    <string name="interlock_moving">Motors must be at 0</string>
+    <string name="interlock_disabled">Kicker disabled on robot</string>
+    <string name="interlock_cooldown">Cooldown active (%1$d ms)</string>
+
+    <string name="tuning_profiles_header">TUNING PROFILES</string>
+    <string name="tuning_new_profile">NEW PROFILE</string>
+    <string name="tuning_profile_name">Profile Name</string>
+    <string name="tuning_delete_title">Delete Profile</string>
+    <string name="tuning_delete_message">Delete profile "%1$s" from local storage?</string>
+    <string name="tuning_pull">PULL FROM ESP32</string>
+    <string name="tuning_push">PUSH &amp; SAVE NVS</string>
+    <string name="tuning_crc_label">ACTIVE CRC32</string>
+    <string name="tuning_version_label">VER</string>
+    <string name="tuning_drive_confirm_title">Robot Currently Driving</string>
+    <string name="tuning_drive_confirm_body">The robot is in DRIVE state. Pushing new PWM limits may alter movement immediately. Continue?</string>
+    <string name="tuning_cross_error">Validation error: base_pwm must be &lt;= max_pwm</string>
+    <string name="tuning_polarity_locked">Polarity locked while motors are moving</string>
+    <string name="tuning_save_local">SAVE PROFILE</string>
+    <string name="tuning_section_drive">DRIVE &amp; SLEW</string>
+    <string name="tuning_section_input">STICK &amp; EXPO</string>
+    <string name="tuning_section_kicker">KICKER TIMING</string>
+    <string name="tuning_section_flags">MODE &amp; POLARITY</string>
+    <string name="tuning_preset_badge">PRESET</string>
+    <string name="tuning_duplicate">DUPLICATE</string>
+    <string name="tuning_rename">RENAME</string>
+    <string name="tuning_brake_coast">COAST</string>
+    <string name="tuning_brake_brake">BRAKE</string>
+
+    <string name="param_base_pwm">base_pwm</string>
+    <string name="param_max_pwm">max_pwm</string>
+    <string name="param_turn_pwm">turn_pwm</string>
+    <string name="param_slew_step">slew_step</string>
+    <string name="param_deadzone">deadzone</string>
+    <string name="param_expo_pct">expo_pct</string>
+    <string name="param_kick_ms">kick_ms</string>
+    <string name="param_kick_cd_ms">kick_cd_ms</string>
+    <string name="param_brake_mode">brake_mode</string>
+    <string name="param_inv_left">inv_left</string>
+    <string name="param_inv_right">inv_right</string>
+    <string name="param_imu_assist">imu_assist</string>
+
+    <string name="blackbox_header">TELEMETRY BLACKBOX</string>
+    <string name="blackbox_record">START RECORDING</string>
+    <string name="blackbox_stop">STOP RECORDING</string>
+    <string name="blackbox_recording_badge">REC 20Hz</string>
+    <string name="blackbox_frames">FRAMES</string>
+    <string name="blackbox_duration">DURATION</string>
+    <string name="blackbox_empty_title">NO SESSIONS RECORDED</string>
+    <string name="blackbox_empty_body">Press Start Recording to capture 20 Hz telemetry frames into the local Room database.</string>
+    <string name="blackbox_export_csv">SHARE CSV</string>
+    <string name="blackbox_export_json">SHARE JSON</string>
+    <string name="blackbox_save_csv">SAVE CSV</string>
+    <string name="blackbox_save_json">SAVE JSON</string>
+    <string name="blackbox_delete_title">Delete Session</string>
+    <string name="blackbox_delete_message">Permanently remove "%1$s" and all %2$d recorded frames?</string>
+    <string name="blackbox_session_name_hint">Session name</string>
+    <string name="blackbox_saved_ok">Export saved successfully</string>
+    <string name="blackbox_export_error">Export failed: %1$s</string>
+
+    <string name="settings_connection">ACTIVE CONNECTION</string>
+    <string name="settings_disconnect">DISCONNECT</string>
+    <string name="settings_device">DEVICE</string>
+    <string name="settings_mode">TRANSPORT MODE</string>
+    <string name="settings_mock_title">Mock / Demo Mode</string>
+    <string name="settings_mock_desc">Use simulated 20 Hz telemetry &amp; virtual ACK responses</string>
+    <string name="settings_language">LANGUAGE</string>
+    <string name="settings_lang_system">System Default</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_id">Bahasa Indonesia</string>
+    <string name="settings_contract">API CONTRACT &amp; UUIDS</string>
+    <string name="settings_contract_ver">CONTRACT VERSION</string>
+    <string name="settings_service_uuid">SERVICE UUID</string>
+    <string name="settings_tx_uuid">TELEMETRY (NOTIFY)</string>
+    <string name="settings_rx_uuid">COMMAND RX (WRITE)</string>
+    <string name="settings_ack_uuid">CONFIG ACK (NOTIFY/READ)</string>
+    <string name="settings_ble_scan_title">BLE SCANNER</string>
+    <string name="settings_ble_disconnect_note">Disconnecting BLE never triggers automatic E-Stop.</string>
+
+    <string name="ack_config_loaded">Config loaded · CRC %1$s</string>
+    <string name="ack_profile_saved">Profile pushed &amp; saved · CRC %1$s</string>
+    <string name="ack_kick_ok">Test kick pulse executed</string>
+    <string name="ack_estop_sent">E-STOP dispatched</string>
+    <string name="ack_reset_estop_ok">E-STOP cleared</string>
+    <string name="ack_error_generic">Command rejected: %1$s (%2$s)</string>
+    <string name="ack_error_field">Command error: %1$s on field %2$s</string>
+    <string name="profile_created">Profile saved: %1$s</string>
+    <string name="profile_deleted">Profile removed</string>
+</resources>

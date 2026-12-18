@@ -1,0 +1,174 @@
+<resources>
+    <string name="app_name">SoccerBot Console</string>
+    <string name="app_subtitle">TERMINAL TELEMETRI &amp; TUNING ESP32</string>
+
+    <string name="tab_telemetry">TELEMETRI</string>
+    <string name="tab_tuning">TUNING</string>
+    <string name="tab_blackbox">BLACKBOX</string>
+    <string name="tab_settings">PENGATURAN</string>
+
+    <string name="status_connected">CONNECTED</string>
+    <string name="status_degraded">LINK_DEGRADED</string>
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_connecting">MENGHUBUNGKAN</string>
+    <string name="status_reconnecting">MENYAMBUNG ULANG</string>
+    <string name="status_mock">MODE DEMO</string>
+
+    <string name="estop_button">E-STOP</string>
+    <string name="reset_estop_button">RESET E-STOP</string>
+    <string name="reset_estop_title">Konfirmasi Reset E-Stop</string>
+    <string name="reset_estop_message">Melepas Emergency Stop akan mengaktifkan kembali motor dan penendang. Pastikan area sekitar robot aman sebelum melanjutkan.</string>
+    <string name="confirm">KONFIRMASI</string>
+    <string name="cancel">BATAL</string>
+    <string name="delete">HAPUS</string>
+    <string name="create">BUAT</string>
+    <string name="save">SIMPAN</string>
+    <string name="close">TUTUP</string>
+
+    <string name="connect_header">PILIH ROBOT TARGET</string>
+    <string name="connect_filter_hint">PREFIX FILTER: SoccerBot-</string>
+    <string name="connect_scan">PINDAI</string>
+    <string name="connect_stop_scan">HENTIKAN</string>
+    <string name="connect_scanning">Memindai perangkat BLE...</string>
+    <string name="connect_empty_title">ROBOT TIDAK DITEMUKAN</string>
+    <string name="connect_empty_body">Nyalakan ESP32 dengan nama SoccerBot-XX atau jalankan Mode Demo untuk menguji seluruh antarmuka.</string>
+    <string name="connect_demo_launch">JALANKAN MODE DEMO</string>
+    <string name="connect_demo_subtitle">Simulasi stream telemetri 20 Hz tanpa perangkat fisik</string>
+    <string name="connect_permission_title">IZIN BLE DIPERLUKAN</string>
+    <string name="connect_permission_body">Izinkan pemindaian dan koneksi Bluetooth agar perangkat SoccerBot dapat ditemukan.</string>
+    <string name="connect_permission_grant">BERIKAN IZIN</string>
+    <string name="connect_bt_off_title">BLUETOOTH NONAKTIF</string>
+    <string name="connect_bt_off_body">Aktifkan Bluetooth pada perangkat untuk memindai robot di sekitar.</string>
+    <string name="connect_bt_enable">AKTIFKAN BLUETOOTH</string>
+    <string name="connect_action">HUBUNGKAN</string>
+    <string name="connect_rssi">RSSI</string>
+    <string name="connect_backoff_msg">Percobaan ulang ke-%1$d dalam %2$d ms</string>
+    <string name="connect_mock_badge">SIM</string>
+    <string name="connect_protocol_info">KONTRAK v1 · MTU 247 (MIN 185)</string>
+
+    <string name="robot_id_format">BOT-%1$02d</string>
+    <string name="rtt_label">RTT</string>
+    <string name="loss_label">LOSS</string>
+    <string name="mtu_label">MTU</string>
+    <string name="state_label">STATE</string>
+    <string name="na_value">N/A</string>
+    <string name="na_no_adc">N/A (Tanpa ADC)</string>
+
+    <string name="chart_motor_title">OUTPUT MOTOR (L / R)</string>
+    <string name="chart_pwm_title">PWM DUTY (LPWM / RPWM)</string>
+    <string name="chart_loop_title">WAKTU LOOP KONTROL (µs)</string>
+    <string name="chart_ds4_title">UMUR PAKET DS4 (ms)</string>
+    <string name="chart_window_hint">10d · 20 Hz</string>
+
+    <string name="card_ds4">DUALSHOCK 4</string>
+    <string name="card_motor_fault">FAULT MOTOR</string>
+    <string name="card_kicker">PENENDANG</string>
+    <string name="card_system">SISTEM &amp; IMU</string>
+    <string name="ds4_conn_ok">TERHUBUNG</string>
+    <string name="ds4_conn_lost">TERPUTUS</string>
+    <string name="fault_none">OK (0x00)</string>
+    <string name="fault_left">L-FAULT</string>
+    <string name="fault_right">R-FAULT</string>
+    <string name="kicker_armed">SIAGA</string>
+    <string name="kicker_disabled">NONAKTIF</string>
+    <string name="kicker_active">MENENDANG</string>
+    <string name="kicker_cooldown">COOLDOWN</string>
+    <string name="sys_heap">FREE HEAP</string>
+    <string name="sys_vbat">BATERAI</string>
+    <string name="sys_imu_yaw">IMU YAW</string>
+    <string name="sys_imu_rate">IMU RATE</string>
+    <string name="sys_imu_offline">IMU OFFLINE</string>
+    <string name="sys_loop_us">LOOP</string>
+
+    <string name="test_kicker_hold">TAHAN 300ms UNTUK TES TENDANG</string>
+    <string name="test_kicker_firing">MENGIRIM PULSA TENDANG...</string>
+    <string name="test_kicker_locked">INTERLOCK TERKUNCI</string>
+    <string name="interlock_estop">Lepas E-Stop terlebih dahulu</string>
+    <string name="interlock_moving">Motor harus berhenti (0)</string>
+    <string name="interlock_disabled">Penendang nonaktif di robot</string>
+    <string name="interlock_cooldown">Cooldown aktif (%1$d ms)</string>
+
+    <string name="tuning_profiles_header">PROFIL TUNING</string>
+    <string name="tuning_new_profile">PROFIL BARU</string>
+    <string name="tuning_profile_name">Nama Profil</string>
+    <string name="tuning_delete_title">Hapus Profil</string>
+    <string name="tuning_delete_message">Hapus profil "%1$s" dari penyimpanan lokal?</string>
+    <string name="tuning_pull">TARIK DARI ESP32</string>
+    <string name="tuning_push">KIRIM &amp; SIMPAN NVS</string>
+    <string name="tuning_crc_label">CRC32 AKTIF</string>
+    <string name="tuning_version_label">VER</string>
+    <string name="tuning_drive_confirm_title">Robot Sedang DRIVE</string>
+    <string name="tuning_drive_confirm_body">Robot saat ini berada dalam state DRIVE. Mengirim batas PWM baru dapat langsung mengubah respons gerak. Lanjutkan?</string>
+    <string name="tuning_cross_error">Validasi gagal: base_pwm harus &lt;= max_pwm</string>
+    <string name="tuning_polarity_locked">Polaritas terkunci saat motor bergerak</string>
+    <string name="tuning_save_local">SIMPAN PROFIL</string>
+    <string name="tuning_section_drive">DRIVE &amp; SLEW</string>
+    <string name="tuning_section_input">STIK &amp; EXPO</string>
+    <string name="tuning_section_kicker">WAKTU PENENDANG</string>
+    <string name="tuning_section_flags">MODE &amp; POLARITAS</string>
+    <string name="tuning_preset_badge">PRESET</string>
+    <string name="tuning_duplicate">DUPLIKAT</string>
+    <string name="tuning_rename">UBAH NAMA</string>
+    <string name="tuning_brake_coast">COAST</string>
+    <string name="tuning_brake_brake">BRAKE</string>
+
+    <string name="param_base_pwm">base_pwm</string>
+    <string name="param_max_pwm">max_pwm</string>
+    <string name="param_turn_pwm">turn_pwm</string>
+    <string name="param_slew_step">slew_step</string>
+    <string name="param_deadzone">deadzone</string>
+    <string name="param_expo_pct">expo_pct</string>
+    <string name="param_kick_ms">kick_ms</string>
+    <string name="param_kick_cd_ms">kick_cd_ms</string>
+    <string name="param_brake_mode">brake_mode</string>
+    <string name="param_inv_left">inv_left</string>
+    <string name="param_inv_right">inv_right</string>
+    <string name="param_imu_assist">imu_assist</string>
+
+    <string name="blackbox_header">BLACKBOX TELEMETRI</string>
+    <string name="blackbox_record">MULAI REKAM</string>
+    <string name="blackbox_stop">HENTIKAN REKAM</string>
+    <string name="blackbox_recording_badge">REKAM 20Hz</string>
+    <string name="blackbox_frames">FRAME</string>
+    <string name="blackbox_duration">DURASI</string>
+    <string name="blackbox_empty_title">BELUM ADA SESI</string>
+    <string name="blackbox_empty_body">Tekan Mulai Rekam untuk menyimpan stream telemetri 20 Hz ke database Room lokal.</string>
+    <string name="blackbox_export_csv">BAGIKAN CSV</string>
+    <string name="blackbox_export_json">BAGIKAN JSON</string>
+    <string name="blackbox_save_csv">SIMPAN CSV</string>
+    <string name="blackbox_save_json">SIMPAN JSON</string>
+    <string name="blackbox_delete_title">Hapus Sesi</string>
+    <string name="blackbox_delete_message">Hapus permanen "%1$s" dan semua %2$d frame terekam?</string>
+    <string name="blackbox_session_name_hint">Nama sesi</string>
+    <string name="blackbox_saved_ok">Berkas ekspor berhasil disimpan</string>
+    <string name="blackbox_export_error">Ekspor gagal: %1$s</string>
+
+    <string name="settings_connection">KONEKSI AKTIF</string>
+    <string name="settings_disconnect">PUTUSKAN</string>
+    <string name="settings_device">PERANGKAT</string>
+    <string name="settings_mode">MODE TRANSPOR</string>
+    <string name="settings_mock_title">Mode Mock / Demo</string>
+    <string name="settings_mock_desc">Gunakan data telemetri simulasi 20 Hz &amp; respons ACK virtual</string>
+    <string name="settings_language">BAHASA</string>
+    <string name="settings_lang_system">Default Sistem</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_id">Bahasa Indonesia</string>
+    <string name="settings_contract">KONTRAK API &amp; UUID</string>
+    <string name="settings_contract_ver">VERSI KONTRAK</string>
+    <string name="settings_service_uuid">SERVICE UUID</string>
+    <string name="settings_tx_uuid">TELEMETRI (NOTIFY)</string>
+    <string name="settings_rx_uuid">COMMAND RX (WRITE)</string>
+    <string name="settings_ack_uuid">CONFIG ACK (NOTIFY/READ)</string>
+    <string name="settings_ble_scan_title">PEMINDAI BLE</string>
+    <string name="settings_ble_disconnect_note">Memutus BLE tidak memicu E-Stop secara otomatis.</string>
+
+    <string name="ack_config_loaded">Konfigurasi dimuat · CRC %1$s</string>
+    <string name="ack_profile_saved">Profil dikirim &amp; disimpan · CRC %1$s</string>
+    <string name="ack_kick_ok">Pulsa tes tendang dijalankan</string>
+    <string name="ack_estop_sent">E-STOP dikirim</string>
+    <string name="ack_reset_estop_ok">E-STOP direset</string>
+    <string name="ack_error_generic">Perintah ditolak: %1$s (%2$s)</string>
+    <string name="ack_error_field">Error perintah: %1$s pada field %2$s</string>
+    <string name="profile_created">Profil disimpan: %1$s</string>
+    <string name="profile_deleted">Profil dihapus</string>
+</resources>

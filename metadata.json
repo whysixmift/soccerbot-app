@@ -1,0 +1,6 @@
+{
+  "name": "SoccerBot Console",
+  "description": "BLE GATT telemetry, PWM tuning, safety interlock, and blackbox diagnostic console for ESP32 competition soccer robots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
